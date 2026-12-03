@@ -9,14 +9,14 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Your Name / Site Title"
+title                    : "Parampreet Singh"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://academicpages.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
+name                     : &name "Parampreet Singh"
+description              : &description "PhD Researcher in Machine Learning & Audio Signal Processing at IIT Kanpur"   # Update this with a general description of your site, this is the default if not overridden by a page
+url                      : https://sparampreet.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "sparampreet/sparampreet.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -24,24 +24,24 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  name             : "Parampreet Singh"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  bio              : "PhD Researcher (SRF) in EE at IIT Kanpur | ML & Signal Processing for Audio & Music"
+  location         : "Kanpur, India"
+  employer         : "Indian Institute of Technology Kanpur"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "parampreetsingh17797@gmail.com" 
 
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  googlescholar    : # URL - Add your Google Scholar profile URL here
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/yourorcidurl"
+  orcid            : # URL - Add your ORCID URL here if you have one
   semantic         : # URL
   ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed           : # URL
   researchgate     : # URL
   scopus           : # URL
   zotero           : # URL
@@ -51,13 +51,13 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : "ParampreetSingh97"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : # Replace this with your Bluesky username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "Parampreet" # Update with your exact LinkedIn handle if different
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -162,39 +162,39 @@ analytics:
 
 # Reading Files
 include:
-  - .htaccess
-  - _pages
-  - files
+- .htaccess
+- _pages
+- files
 exclude:
-  - "*.sublime-project"
-  - "*.sublime-workspace"
-  - .asset-cache
-  - .bundle
-  - .github
-  - .jekyll-assets-cache
-  - .sass-cache
-  - assets/js/_main.js
-  - assets/js/plugins
-  - assets/js/vendor
-  - CHANGELOG
-  - Capfile
-  - config
-  - Dockerfile
-  - Gemfile
-  - Gruntfile.js
-  - gulpfile.js
-  - LICENSE
-  - local
-  - log
-  - node_modules
-  - package.json*
-  - Rakefile
-  - README
-  - tmp
-  - vendor
+- "*.sublime-project"
+- "*.sublime-workspace"
+- .asset-cache
+- .bundle
+- .github
+- .jekyll-assets-cache
+- .sass-cache
+- assets/js/_main.js
+- assets/js/plugins
+- assets/js/vendor
+- CHANGELOG
+- Capfile
+- config
+- Dockerfile
+- Gemfile
+- Gruntfile.js
+- gulpfile.js
+- LICENSE
+- local
+- log
+- node_modules
+- package.json*
+- Rakefile
+- README
+- tmp
+- vendor
 keep_files:
-  - .git
-  - .svn
+- .git
+- .svn
 encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
@@ -239,7 +239,7 @@ collections:
 # These settings control how pages and collections are included in the site
 defaults:
   # _posts
-  - scope:
+- scope:
       path: ""
       type: posts
     values:
@@ -250,14 +250,14 @@ defaults:
       share: true
       related: true
   # _pages
-  - scope:
+- scope:
       path: ""
       type: pages
     values:
       layout: single
       author_profile: true
   # _teaching
-  - scope:
+- scope:
       path: ""
       type: teaching
     values:
@@ -266,7 +266,7 @@ defaults:
       share: true
       comments: true
   # _publications
-  - scope:
+- scope:
       path: ""
       type: publications
     values:
@@ -275,7 +275,7 @@ defaults:
       share: true
       comments: true
   # _portfolio
-  - scope:
+- scope:
       path: ""
       type: portfolio
     values:
@@ -284,7 +284,7 @@ defaults:
       share: true
       comment: true
   # _talks
-  - scope:
+- scope:
       path: ""
       type: talks
     values:
@@ -308,21 +308,21 @@ timezone: Etc/UTC # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 # Plugins
 plugins:
-  - jekyll-feed
-  - jekyll-gist
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-redirect-from
-  - jemoji
+- jekyll-feed
+- jekyll-gist
+- jekyll-paginate
+- jekyll-sitemap
+- jekyll-redirect-from
+- jemoji
 
 # Mimic GitHub Pages with --safe
 whitelist:
-  - jekyll-feed
-  - jekyll-gist
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-redirect-from
-  - jemoji
+- jekyll-feed
+- jekyll-gist
+- jekyll-paginate
+- jekyll-sitemap
+- jekyll-redirect-from
+- jemoji
 
 
 # Archives
@@ -345,19 +345,3 @@ tag_archive:
 # jekyll-archives:
 #   enabled:
 #     - categories
-#     - tags
-#   layouts:
-#     category: archive-taxonomy
-#     tag: archive-taxonomy
-#   permalinks:
-#     category: /categories/:name/
-#     tag: /tags/:name/
-
-
-# HTML Compression
-# - https://jch.penibelst.de/
-compress_html:
-  clippings: all
-  comments: ["<!-- ", " -->"]
-  ignore:
-    envs: development
